@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Jersey Shore Confessions",
-  description: "Record a video confession and send it securely with Supabase, Twilio, and Resend.",
+  description: "Record a video confession and send it securely with Supabase and Twilio.",
 };
 
 export default function RootLayout({

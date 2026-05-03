@@ -21,7 +21,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=
 TWILIO_ACCOUNT_SID=
 TWILIO_AUTH_TOKEN=
 TWILIO_PHONE_NUMBER=
-RESEND_API_KEY=
 ```
 
 If you would like a template file, use `.env.example` as a starting point.
@@ -46,12 +45,6 @@ If you want authenticated uploads, configure the bucket and policies for authent
 1. Sign up for Twilio and get your `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and a verified `TWILIO_PHONE_NUMBER`.
 2. Add those values to `.env.local`.
 3. Ensure the `from` phone number is authorized for your account.
-
-## Resend Setup
-
-1. Sign up for Resend.
-2. Add your API key to `RESEND_API_KEY`.
-3. The `send-email` endpoint uses this key to send email notifications.
 
 ## Build and Production
 
@@ -98,5 +91,4 @@ Be sure to set environment variables on the platform.
 
 - The UI records video in the browser and uploads to Supabase Storage.
 - The `send-sms` API route sends links using Twilio.
-- The `send-email` API route sends email via Resend.
-- Keep your Supabase keys and Twilio/Resend secrets private.
+- Keep your Supabase and Twilio secrets private.
